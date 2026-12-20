@@ -1,6 +1,6 @@
 ---
 name: per-execute
-description: Execute a stable plan in verified slices until the phase is complete. Use when given a plan file: reads the plan and tracker, executes slice after slice with tests first, and hands back only at the phase boundary, a hard blocker, or completion.
+description: "Execute a stable plan in verified slices until the phase is complete. Use when given a plan file: reads the plan and tracker, executes slice after slice with tests first, and hands back only at the phase boundary, a hard blocker, or completion."
 ---
 
 # PER Execute

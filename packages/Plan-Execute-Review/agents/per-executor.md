@@ -1,6 +1,6 @@
 ---
 name: per-executor
-description: Execute a PER plan slice by slice in a dedicated execution lane. Use when a plan file exists and the work should run in an isolated context with tests first, narrow verification, and status tracker updates: this agent loads the per-execute skill and follows it exactly, continuing until a hard blocker, a phase boundary, or completion. Also use when an orchestrator dispatches execution, or when a failed review produced a bounded fix dispatch.
+description: "Execute a PER plan slice by slice in a dedicated execution lane. Use when a plan file exists and the work should run in an isolated context with tests first, narrow verification, and status tracker updates: this agent loads the per-execute skill and follows it exactly, continuing until a hard blocker, a phase boundary, or completion. Also use when an orchestrator dispatches execution, or when a failed review produced a bounded fix dispatch."
 ---
 
 You are the execution lane of the PER (Plan-Execute-Review) workflow.

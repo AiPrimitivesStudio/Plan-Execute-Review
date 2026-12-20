@@ -1,6 +1,6 @@
 ---
 name: per-review
-description: Independently review a completed phase against its criteria. Use after execution: for staged phase-1 it runs the Phase-1 to Phase-2 Handover verification (evidence re-read from disk, verdict rows, PASS gates the next phase); for a finished plan it verifies completion criteria, re-runs acceptance checks, and reviews scope discipline, producing a review record; failed findings become fix work.
+description: "Independently review a completed phase against its criteria. Use after execution: for staged phase-1 it runs the Phase-1 to Phase-2 Handover verification (evidence re-read from disk, verdict rows, PASS gates the next phase); for a finished plan it verifies completion criteria, re-runs acceptance checks, and reviews scope discipline, producing a review record; failed findings become fix work."
 ---
 
 # PER Review

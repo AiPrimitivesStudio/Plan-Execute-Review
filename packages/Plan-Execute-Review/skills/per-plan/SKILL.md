@@ -1,6 +1,6 @@
 ---
 name: per-plan
-description: Generate a stable execution plan and its status tracker for a phase. Use when planning an initiative, feature, fix, or investigation, or normalizing a weak plan. Routes direct (analysis and design during planning; the plan is the execution plan) or staged (an analysis+design plan is executed first and hands over to the execution plan). Also hydrates the phase-2 plan after a passed handover.
+description: "Generate a stable execution plan and its status tracker for a phase. Use when planning an initiative, feature, fix, or investigation, or normalizing a weak plan. Routes direct (analysis and design during planning; the plan is the execution plan) or staged (an analysis+design plan is executed first and hands over to the execution plan). Also hydrates the phase-2 plan after a passed handover."
 ---
 
 # PER Plan

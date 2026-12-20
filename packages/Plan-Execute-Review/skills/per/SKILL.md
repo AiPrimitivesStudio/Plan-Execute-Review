@@ -1,6 +1,6 @@
 ---
 name: per
-description: Run a complete Plan-Execute-Review cycle for an initiative and take it to done without babysitting. Use when the user wants an idea, feature, fix, or investigation driven end-to-end: routes direct (one cycle) or staged (two cycles gated by the phase handover) automatically, delegates each phase to subagents, and only comes back to the user for blockers, decisions, or failures. The phase skills (per-plan, per-execute, per-review) can also be invoked individually for manual control.
+description: "Run a complete Plan-Execute-Review cycle for an initiative and take it to done without babysitting. Use when the user wants an idea, feature, fix, or investigation driven end-to-end: routes direct (one cycle) or staged (two cycles gated by the phase handover) automatically, delegates each phase to subagents, and only comes back to the user for blockers, decisions, or failures. The phase skills (per-plan, per-execute, per-review) can also be invoked individually for manual control."
 ---
 
 # PER

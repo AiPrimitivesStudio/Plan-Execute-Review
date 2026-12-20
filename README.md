@@ -1,6 +1,6 @@
 # Plan-Execute-Review (PER)
 
-**A Plan → Execute → Review**
+**Plan → Execute → Review**
 
 A workflow for AI agents, packaged as four loadable skills. PER takes an initiative from idea to independently verified completion: a planner that writes execution-ready plans, an executor that works in verified slices without stopping to chat, and a reviewer that is never the agent that did the work. It is domain-agnostic: at home in the software lifecycle, but just as effective on research, documentation, operations, or any other multi-step task an agent can execute and verify.
 
@@ -35,6 +35,10 @@ The phase skills impose no coding, documentation, research, or operations standa
 | `per-review` | Reviewer. Runs the phase-1 to phase-2 handover for staged work and the final review for everything, writing durable verdict records. |
 
 The phase skills (`per-plan`, `per-execute`, `per-review`) work standalone for manual control; `per` is the proxy for when you want the whole chain driven.
+
+The package also ships an always-on routing instruction, `instructions/per-routing.md`, that points multi-step plan, execute, and review work at the PER skills.
+
+Delegation ships as four agent lanes under `agents/`: `per-orchestrator` drives the whole chain, while `per-planner`, `per-executor`, and `per-reviewer` each wrap one phase skill. Each lane is a thin persona that loads its sibling skill and adds no procedure of its own, so phases can run in isolated contexts and reviews stay independent of execution.
 
 ## How a run works
 
@@ -179,6 +183,13 @@ Each skill's reply ends with the exact prompt for the next step, so driving a ru
 
 ```text
 packages/Plan-Execute-Review/
+  instructions/
+    per-routing.md        always-on routing instruction for the PER skills
+  agents/
+    per-orchestrator.md   lane agent: drives the whole PER chain
+    per-planner.md        lane agent: runs the per-plan skill in an isolated context
+    per-executor.md       lane agent: runs the per-execute skill in an isolated context
+    per-reviewer.md       lane agent: runs the per-review skill in a fresh review context
   skills/
     per/
       SKILL.md

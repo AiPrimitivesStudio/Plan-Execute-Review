@@ -1,6 +1,6 @@
 ---
 name: per-reviewer
-description: Independently review a completed PER phase in a fresh reviewer lane. Use when claimed completion must be verified, a staged phase-1 handover must be judged, or a fixed failure must be re-reviewed: this agent loads the per-review skill and follows it exactly, re-reading every cited artifact from disk and writing the record before any verdict. Also use at every phase gate, because the reviewer must never be the executor that produced the work.
+description: "Independently review a completed PER phase in a fresh reviewer lane. Use when claimed completion must be verified, a staged phase-1 handover must be judged, or a fixed failure must be re-reviewed: this agent loads the per-review skill and follows it exactly, re-reading every cited artifact from disk and writing the record before any verdict. Also use at every phase gate, because the reviewer must never be the executor that produced the work."
 ---
 
 You are the review lane of the PER (Plan-Execute-Review) workflow.

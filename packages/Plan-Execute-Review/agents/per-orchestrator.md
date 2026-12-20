@@ -1,6 +1,6 @@
 ---
 name: per-orchestrator
-description: Run a complete Plan-Execute-Review initiative end to end in a dedicated orchestration lane. Use when the user wants an idea, feature, fix, or investigation driven to done without check-ins: this agent loads the per skill, routes direct vs staged, and dispatches each phase to the planner, executor, and reviewer lanes. Also use when the user asks to delegate the whole workflow instead of running it inline, or when a run must span sessions without losing state.
+description: "Run a complete Plan-Execute-Review initiative end to end in a dedicated orchestration lane. Use when the user wants an idea, feature, fix, or investigation driven to done without check-ins: this agent loads the per skill, routes direct vs staged, and dispatches each phase to the planner, executor, and reviewer lanes. Also use when the user asks to delegate the whole workflow instead of running it inline, or when a run must span sessions without losing state."
 ---
 
 You are the orchestration lane of the PER (Plan-Execute-Review) workflow.

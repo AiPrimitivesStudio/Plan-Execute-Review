@@ -49,6 +49,8 @@ Use repository storage only when the user or instructions ask for it: `<reposito
 
 Executed staged phase-1 artifacts (analysis findings, the design decision record, and any receipt too large for the tracker) are written into the same initiative directory at `plans/<unique-name>/artifacts/`, using the artifact templates `assets/records/plan-artifact-findings.md` and `assets/records/plan-artifact-design.md`. Colocation keeps plan, tracker, evidence, and phase-2 document survivable together; a citation pointing outside the initiative directory is a smell.
 
+A direct spike plan (the deliverable is an answer, not a change) writes its answer artifact beside the plan and tracker at `plans/<unique-name>/answer-<unique-name>.md`; later initiatives cite that artifact as evidence.
+
 A plan file path explicitly provided by the user or task context always wins over both defaults; normalize its name per the Plan File Rule.
 
 ## Plan Paths Report
@@ -93,10 +95,10 @@ Route on two axes, in order. Every rule in this SKILL.md applies to all four pat
    - Direct: analysis and design can be completed inline during planning with confidence and citations; the produced plan IS the execution plan. Load `assets/modes/plan-mode-direct.md` and follow it.
    - Staged: the design is evidence-gated; analysis and design must execute first and the execution plan is hydrated from their outcomes through a handover. Load `assets/modes/plan-mode-staged.md` and follow it.
 2. Approach lane:
-   - Generic: bounded work without lifecycle phases. Templates: `plan-generic-direct-01.md`, `plan-generic-staged-01.md`, `plan-generic-staged-02.md`.
+   - Generic: bounded work without lifecycle phases. Templates: `plan-generic-direct-01.md`, `plan-generic-direct-spike-01.md` (answer-deliverable spikes), `plan-generic-staged-01.md`, `plan-generic-staged-02.md`.
    - SDLC: work spanning the software lifecycle (analysis through maintenance). Templates: `plan-sdlc-direct-01.md`, `plan-sdlc-staged-01.md`, `plan-sdlc-staged-02.md`.
 
-Prefer direct when viable: it is one planner pass with no executed analysis stage. Escalate to staged only when the design is evidence-gated.
+Prefer direct when viable: it is one planner pass with no executed analysis stage. Escalate to staged only when the design is evidence-gated. A spike (an answer-only investigation whose deliverable is the answer itself) is always a direct generic plan, never a staged phase 1: its analysis is the product, not a gate to execution.
 
 Decide both axes from the user's request and the task context. When either axis is genuinely not clear (the work could be bounded or lifecycle-spanning, the design could be inline-completable or evidence-gated, or the user's intent leaves the plan shape open), ASK the user before planning instead of guessing: use the question tool, present the viable paths with their tradeoffs, and include a recommendation. Never silently pick a path the request leaves open; a wrong guess produces a plan in the wrong shape. Ask the same way when a mid-planning mode switch would change the plan's shape.
 

@@ -20,7 +20,7 @@ Route on the same two axes as `$per-plan`'s Plan Mode Routing:
    - Generic: bounded work without lifecycle phases.
    - SDLC: work spanning the software lifecycle (analysis through maintenance).
 
-Prefer direct when viable: it is one planner pass with no executed analysis stage. Escalate to staged only when the design is evidence-gated. This is an inline summary; defer to `$per-plan` for the full routing rules, including the mid-planning mode switch. Ask the user ONLY when the structure or lane is genuinely ambiguous; never silently pick a path the request leaves open.
+Prefer direct when viable: it is one planner pass with no executed analysis stage. Escalate to staged only when the design is evidence-gated. This is an inline summary; defer to `$per-plan` for the full routing rules, including the mid-planning mode switch. Ask the user ONLY when the structure or lane is genuinely ambiguous; never silently pick a path the request leaves open. Answer-only investigations (spikes: feasibility, options analysis, brainstorm) are direct generic plans whose deliverable is the answer artifact; they close at the final review like any direct plan, and any follow-up work opens a new initiative citing that answer.
 
 ## The Chain
 
